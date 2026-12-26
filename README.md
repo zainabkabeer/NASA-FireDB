@@ -6,6 +6,10 @@ The project was built as a university database project. It includes a FastAPI ba
 
 > **Data and security notice:** This repository contains application source code only. It does **not** include SQL Server databases, database backups, raw fire datasets, credentials, or local environment files. The application expects existing local databases named `NASA_FireDB_Traditional` and `NASA_FireDB_Advanced`; it does not create or modify SQL Server data, schemas, indexes, permissions, or settings.
 
+## Project Demo
+
+![NASA-FireDB demo](docs/demo.gif)
+
 ## Purpose and features
 
 The dashboard demonstrates how physical database design affects analytical workloads while providing a complete read-only interface over stored fire records.
